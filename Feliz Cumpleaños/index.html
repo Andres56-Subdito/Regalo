@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap"
+      rel="stylesheet"
+    />
+    <title>Feliz Cumpleaños</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="mobile.css"
+      media="only screen and (max-width: 768px)"
+    />
+  </head>
+  <body>
+    <!--Confeti Atras-->
+    <canvas id="canvas1"></canvas>
+
+    <div class="contenedor">
+      <!-- PortaRetrato -->
+      <div class="portaretrato-torta-caja">
+        <div class="portaretrato">
+          <div class="marco">
+            <img src="C:\Users\admin\Desktop\Feliz Cumpleaños\recursos\cumpleañero.jpg" alt="Foto" />
+          </div>
+          <div class="soporte-marco"></div>
+        </div>
+
+        <!--Torta De Cumpleaños-->
+        <div class="torta-cumpleaños">
+          <div class="torta">
+            <div class="chocolate"></div>
+          </div>
+          <div class="vela"></div>
+          <div class="llama"></div>
+        </div>
+
+        <!--Caja De Regalo-->
+        <div class="caja-wrapper">
+          <div class="caja">
+            <div class="cinta-de-regalo">
+              <div class="cinta-de-regalo-izquierda"></div>
+              <div class="cinta-de-regalo-derecha"></div>
+              <div class="cinta-de-regalo-centro"></div>
+            </div>
+            <div class="regalos">
+              <div class="regalo-sombra"></div>
+            </div>
+            <div class="regalo"></div>
+            <div class="icono-estrella estrella1"></div>
+            <div class="icono-estrella estrella2"></div>
+            <div class="icono-estrella estrella3"></div>
+            <div class="icono-estrella estrella4"></div>
+            <div class="icono-estrella estrella5"></div>
+          </div>
+        </div>
+
+        <!--Mensaje Feliz Cumpleaños-->
+        <div class="happy-birthday">Feliz Cumpleaños</div>
+      </div>
+
+      <!--Mesa-->
+      <div class="soporte"></div>
+    </div>
+
+    <!-- Carta Modal -->
+    <div class="modal-carta" id="modalCarta">
+      <div class="contenido-carta">
+        <div class="carta">
+          <h2>Querida abigail</h2>
+          <p>
+            En este día tan especial quiero desearte un muy feliz cumpleaños abigail, te has
+            vuelto en una persona muy especial para mi y quiero que sepas que siempre estaré a tu lado
+            para apoyarte en todo lo que necesites ya que desde el primer día que te conocí me hiciste 
+            sentir cosas que nunca había sentido, aunque nos conocemos hace poco tiempo siento que te conozco 
+            de toda la vida y eso es algo que me hace sentir muy feliz, ademas llegaste en un momento de mi vida en el 
+            que necesitaba a alguien como tú y me alegra mucho que hayas llegado a mi vida,
+            te amare por siempre y espero que este día sea tan especial como tú lo eres para mi feliz cumpleaños abigail
+
+          </p>
+          <p class="firma">Con cariño,<br />Mario</p>
+        </div>
+      </div>
+    </div>
+
+    <!--Confeti Delante-->
+    <canvas id="canvas2"></canvas>
+
+    <!--Todo Oscuro-->
+    <audio id="soplido" src="/proyectos/Feliz Cumpleaños/recursos/soplar1.mp3" preload="auto"></audio>
+    <audio
+      id="cancion"
+      src="/proyectos/Feliz Cumpleaños/recursos/cancion.mp3"
+      preload="auto"
+    ></audio>
+    <div class="overlay"></div>
+
+    <!-- Corazón de PROYECTO_01 (Derecha) -->
+    <div class="heart-wrapper" style="top: 30%; right: 22%;">
+      <div class="heart">
+          <p>Me gustan tus datos random, tu capacidad de pasar de un tema a otro, tu creatividad, tu paciencia para escucharme y ser cursi conmigo❤️</p>
+      </div>
+    </div>
+
+    <!-- Segundo Corazón (Izquierda) -->
+    <div class="heart-wrapper" style="top: 30%; left: 20%;">
+      <div class="heart">
+          <p>Me gusta tu sonrisa, tus expresiones, tus bailes random, tu amor a los animales y tu forma de ser ❤️</p>
+      </div>
+    </div>
+
+    <script src="Confeti.js"></script>
+    <script src="Confeti2.js"></script>
+    <script src="Sorpresa.js"></script>
+  </body>
+</html>
+
+
